@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Tipografía */
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+
+  /* Paleta health & wellness */
+  --color-mint:    #D6F3F4;  /* fondo claro */
+  --color-sky:     #74B3CE;  /* azul acero */
+  --color-teal:    #508991;  /* teal medio */
+  --color-deep:    #004346;  /* teal oscuro — primary */
+  --color-navy:    #172A3A;  /* azul marino oscuro — texto */
+  --color-white:   #FFFFFF;
+}
